@@ -1,0 +1,17 @@
+{
+  "title": "ECG12 · ESP32-S3",
+  "repo": "ecg12-esp32s3",
+  "file": "hardware/ECG12-ESP32.epro2",
+  "boards": [
+    {
+      "id": "ctrl",
+      "name": "PCD_enclosure",
+      "label": "主控板"
+    },
+    {
+      "id": "afe",
+      "name": "PCB_AFE",
+      "label": "采集板"
+    }
+  ]
+}

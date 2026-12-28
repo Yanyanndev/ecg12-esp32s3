@@ -1,0 +1,42 @@
+{
+  "buttons_mm": {
+    "SW2": [
+      52.079,
+      27.813
+    ],
+    "SW3": [
+      2.93,
+      29.464
+    ],
+    "SW4": [
+      2.93,
+      23.241
+    ],
+    "SW5": [
+      2.93,
+      17.272
+    ],
+    "SW6": [
+      2.93,
+      11.43
+    ],
+    "SW7": [
+      2.93,
+      5.461
+    ]
+  },
+  "diameter_mm": 3.8,
+  "cap_head_mm": 3.2,
+  "shoulder_mm": 4.56,
+  "height_options_mm": [
+    4.5,
+    4.85,
+    5.2
+  ],
+  "tip_side_mm": 2.4,
+  "nominal_switch_package_height_mm": 2.0,
+  "nominal_face_to_switch_mm": 4.4,
+  "modeled_push_mm": 0.3,
+  "stem_height_measured_on_real_device": false,
+  "physical_testing": false
+}

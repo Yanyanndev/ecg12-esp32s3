@@ -1,0 +1,1 @@
+frames=4104 plotted_leads=12 bad_footers=0 host_drops=0 saturated_frames=0 timing_gaps=0 device_clock=True sample_rate=250 plotted_seconds=4.999 raw_channels=8 report=ok

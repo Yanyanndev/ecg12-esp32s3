@@ -1,0 +1,3 @@
+# Keep the simulator fixture checksums stable on every checkout.
+skx2000-250sps.csv text eol=lf
+historical-ble-250sps.txt text eol=lf

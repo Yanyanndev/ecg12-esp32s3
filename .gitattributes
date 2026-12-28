@@ -1,0 +1,12 @@
+# Preserve verified binary, source and fixture bytes on all platforms.
+* -text
+*.png binary
+*.epro2 binary
+*.zip binary
+*.3mf binary
+*.stl binary
+*.step -text
+docs/index.html linguist-generated=true
+mechanical/print/* linguist-generated=true
+mechanical/cad/* linguist-generated=true
+mechanical/v18/* linguist-generated=true
